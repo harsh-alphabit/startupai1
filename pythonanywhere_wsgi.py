@@ -29,7 +29,7 @@ os.environ['DJANGO_SECRET_KEY'] = 'CHANGE-ME-to-a-real-secret-key'
 # Host is: yourusername.mysql.pythonanywhere-services.com
 os.environ['DB_NAME'] = 'yourusername$startup'
 os.environ['DB_USER'] = 'yourusername'
-os.environ['DB_PASSWORD'] = 'your-mysql-password'
+os.environ['DB_PASSWORD'] = 'zz'
 os.environ['DB_HOST'] = 'yourusername.mysql.pythonanywhere-services.com'
 os.environ['DB_PORT'] = '3306'
 

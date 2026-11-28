@@ -1,0 +1,9 @@
+# Nixpacks configuration for Railway
+[phases.setup]
+aptPkgs = ["default-libmysqlclient-dev", "pkg-config"]
+
+[phases.install]
+cmds = ["pip install -r requirements.txt"]
+
+[start]
+cmd = "python manage.py migrate --noinput && python manage.py collectstatic --noinput && gunicorn startup.wsgi --bind 0.0.0.0:$PORT"
